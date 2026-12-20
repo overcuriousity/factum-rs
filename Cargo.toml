@@ -52,7 +52,7 @@ zip = { version = "9", default-features = false, features = ["deflate"] }
 # the image on the clipboard, which egui does not hand over unchanged (it premultiplies the alpha)
 arboard = { version = "3", optional = true }
 eframe = { version = "0.37", optional = true, default-features = false, features = ["clipboard", "default_fonts", "glow", "wayland", "x11"] }
-egui = { version = "0.37", optional = true }
+egui = { version = "0.38", optional = true }
 rfd = { version = "0.17", optional = true }
 ureq = { version = "3", optional = true, default-features = false, features = ["rustls", "platform-verifier", "gzip"] }
 # a path is shortened between graphemes, so an accent stays on its letter (egui depends on it already)
